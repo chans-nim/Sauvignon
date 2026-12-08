@@ -1,48 +1,48 @@
 {
   "schema_version": 2,
   "latest_current": {
-    "tag": "data-snapshot-20261208-0835",
+    "tag": "data-snapshot-20261209-0120",
     "release_type": "snapshot",
-    "file_name": "data-snapshot-20261208-0835.parquet",
-    "sha256": "d7db6cc485538c3f4a59c3beb5476d33ea2856e12c536e91e45c5fb2bef7984e",
-    "row_count": 7737498,
-    "created_at": "2026-12-07T23:36:01Z",
+    "file_name": "data-snapshot-20261209-0120.parquet",
+    "sha256": "8d892099a3f5d6ef2a4afbe2abf39a32629efb3c4cc0ea55f20a9ac965c9771b",
+    "row_count": 7741294,
+    "created_at": "2026-12-08T16:21:33Z",
     "min_date": "2016-01-04",
-    "max_date": "2026-12-07",
+    "max_date": "2026-12-08",
     "assets": [
       {
-        "name": "data-snapshot-20261208-0835.json",
-        "sha256": "5b5c3a0e790457dbd0d6314995bf05bc44bd67acb1bb7fbd7164bc04641ccb08",
+        "name": "data-snapshot-20261209-0120.json",
+        "sha256": "096444c7166ffdc2829f0e45e9e9405ef5729bf5cd6277c206b03bee14f697e7",
         "bytes": 1498,
-        "updated_at": "2026-12-07T23:36:01Z",
+        "updated_at": "2026-12-08T16:21:33Z",
         "release_type": "snapshot"
       },
       {
-        "name": "data-snapshot-20261208-0835.output1-latest.parquet",
-        "sha256": "51bdf46e11d3c7f2bfb92822391a1eb65fcad48a10260d8bcfe9d6ebc348318d",
-        "bytes": 1054335,
-        "updated_at": "2026-12-07T23:36:01Z",
+        "name": "data-snapshot-20261209-0120.output1-latest.parquet",
+        "sha256": "b1fa2506795021f0209ea8b484068553ca2dd895cc59ea526b5e82c847f188fd",
+        "bytes": 1494212,
+        "updated_at": "2026-12-08T16:21:33Z",
         "release_type": "snapshot"
       },
       {
-        "name": "data-snapshot-20261208-0835.parquet",
-        "sha256": "d7db6cc485538c3f4a59c3beb5476d33ea2856e12c536e91e45c5fb2bef7984e",
-        "bytes": 153293872,
-        "updated_at": "2026-12-07T23:36:01Z",
+        "name": "data-snapshot-20261209-0120.parquet",
+        "sha256": "8d892099a3f5d6ef2a4afbe2abf39a32629efb3c4cc0ea55f20a9ac965c9771b",
+        "bytes": 154795534,
+        "updated_at": "2026-12-08T16:21:33Z",
         "release_type": "snapshot"
       },
       {
-        "name": "data-snapshot-20261208-0835.sha256",
-        "sha256": "9d843927bb28cb046640f8f2afb68b3c24cc91435468b5964339c8c795449dc8",
+        "name": "data-snapshot-20261209-0120.sha256",
+        "sha256": "b15a4b52605e7798f75f061db11361dc6376224b240508b720c1f2113c1cdc0d",
         "bytes": 65,
-        "updated_at": "2026-12-07T23:36:01Z",
+        "updated_at": "2026-12-08T16:21:33Z",
         "release_type": "snapshot"
       },
       {
-        "name": "data-snapshot-20261208-0835.ticker-state.parquet",
-        "sha256": "a0a02a8aa9dda375d3e8e37f3aed2a14bb5417ab99b09924d6f27b4708a813cb",
-        "bytes": 212576,
-        "updated_at": "2026-12-07T23:36:01Z",
+        "name": "data-snapshot-20261209-0120.ticker-state.parquet",
+        "sha256": "2376ccd373b5ff60bfe16dcfbfdfe6542f59f862721c28e7f95e3d354f1e30db",
+        "bytes": 212588,
+        "updated_at": "2026-12-08T16:21:33Z",
         "release_type": "snapshot"
       }
     ]
@@ -60,10 +60,15 @@
     "assets": []
   },
   "release_type": "snapshot",
-  "row_count": 7737498,
-  "created_at": "2026-12-07T23:36:01Z",
+  "row_count": 7741294,
+  "created_at": "2026-12-08T16:21:33Z",
   "history": {
     "release_tags": [
+      {
+        "tag": "data-snapshot-20261209-0120",
+        "release_type": "snapshot",
+        "created_at": "2026-12-08T16:21:33Z"
+      },
       {
         "tag": "data-snapshot-20261208-0835",
         "release_type": "snapshot",
@@ -658,11 +663,6 @@
         "tag": "data-snapshot-20260911-1619",
         "release_type": "snapshot",
         "created_at": "2026-09-11T16:20:26Z"
-      },
-      {
-        "tag": "data-snapshot-20260911-0659",
-        "release_type": "snapshot",
-        "created_at": "2026-09-11T06:59:48Z"
       }
     ],
     "delta_tags": []
