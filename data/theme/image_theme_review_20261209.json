@@ -1,0 +1,588 @@
+{
+  "reviewId": "image-themes-20261209",
+  "reviewedAsOf": "2026-12-09",
+  "sourceImages": {
+    "image_6g": "첨부 1: 6G 통신 관련주 총정리",
+    "image_optical": "첨부 2: 광통신 부품·광소재 / 장비·네트워크 / 관련 장비",
+    "image_quantum": "첨부 3: 양자내성암호·양자보안·네트워크 보안 분류표",
+    "image_quotes": "첨부 4: 양자암호/양자컴퓨팅 시세 화면 (촬영일 미상)",
+    "image_ai": "첨부 5: AI 에이전트 관련주 분류표"
+  },
+  "sources": {
+    "lig_rename": {
+      "url": "https://kind.krx.co.kr/external/2026/03/26/003520/20260318003333/70659.htm",
+      "level": "official",
+      "scope": "이노와이어리스에서 엘아이지아큐버로 상호 변경"
+    },
+    "lig_business": {
+      "url": "https://www.ligaccuver.com/pages/kor/main.asp",
+      "level": "official",
+      "scope": "5G/6G 무선망 시험·품질 검증 사업"
+    },
+    "gan": {
+      "url": "https://ettrends.etri.re.kr/ettrends/215/0905215001/0905215001.html",
+      "level": "research",
+      "scope": "RFHIC·웨이비스의 GaN 산업 위치 및 RF·5G/6G 응용"
+    },
+    "rf_package": {
+      "url": "https://samara.kr/disclosure/20250814002851",
+      "level": "filing_mirror",
+      "scope": "RF머트리얼즈 무선·광통신용 반도체 패키지"
+    },
+    "light": {
+      "url": "https://kind.krx.co.kr/external/2026/03/16/002010/20260316005805/11011.htm",
+      "level": "official",
+      "scope": "빛샘전자 광통신 선로부품·네트워크 사업"
+    },
+    "tmc": {
+      "url": "https://kwcomp.fnguide.com/CompanyInfo/Snapshot?cmp_cd=217590",
+      "level": "company_profile",
+      "scope": "선박·해양 케이블 및 광케이블 사업"
+    },
+    "fiber": {
+      "url": "https://fiberpro.com/product_upload/FD3000_TS3000_Distributed_Temperature_Sensing_Fiber_Optic_Repeater.pdf",
+      "level": "official",
+      "scope": "광섬유 센서·광학 측정 기술; CPO 공급 확인 자료가 아님"
+    },
+    "quantum_chain": {
+      "url": "https://www.hanaw.com/download/research/FileServer/WEB/info/small_cap/2025/02/25/2025_Theme.pdf",
+      "level": "research",
+      "scope": "아이씨티케이·엑스게이트·우리로·코위버·한국첨단소재의 양자보안 연관 기술"
+    },
+    "advanced": {
+      "url": "https://kind.krx.co.kr/external/2026/01/09/000328/20260109001038/10001.htm",
+      "level": "official",
+      "scope": "한국첨단소재 QKD용 광부품·모듈 개발·공급; 완제품 장비 업체와 구분"
+    },
+    "dream": {
+      "url": "https://www.dreamsecurity.com/",
+      "level": "official",
+      "scope": "PQC 암호모듈 및 양자키관리 솔루션"
+    },
+    "raon": {
+      "url": "https://www.raon.com/ko/about/news_list/view/558",
+      "level": "official",
+      "scope": "양자내성암호 보안 체계 공급 발표"
+    },
+    "aton": {
+      "url": "https://www.atoncorp.com/press-view/117",
+      "level": "official",
+      "scope": "Quantum Safe 인증·보안 솔루션"
+    },
+    "genians": {
+      "url": "https://www.genians.co.kr/pr-room/press/20261022?hs_amp=true",
+      "level": "official",
+      "scope": "ZTNA 게이트웨이 인증·키 교환 단계 PQC 적용"
+    },
+    "kica": {
+      "url": "https://www.market-ink.co.kr/news/articleView.html?idxno=16419",
+      "level": "press_report",
+      "scope": "한국정보인증 공동인증서용 PQC 솔루션 상용화 보도"
+    },
+    "crosscert": {
+      "url": "https://patents.google.com/patent/KR102978859B1/ko",
+      "level": "patent",
+      "scope": "한국전자인증 PQC 기반 월렛 특허; 상용 매출 증거가 아님"
+    },
+    "ksign": {
+      "url": "https://zdnet.co.kr/view/?no=20260430080052",
+      "level": "press_report",
+      "scope": "양자내성암호 전환 핵심기술 개발 과제 협약 보도"
+    },
+    "ranix": {
+      "url": "https://www.ranix.co.kr/kr/ir/data.php?bgu=view&idx=476",
+      "level": "official",
+      "scope": "하이브리드 PQC 보안칩 개발 및 TRNG IP 검증 발표"
+    },
+    "konan": {
+      "url": "https://www.konantech.com/company/news/974",
+      "level": "official",
+      "scope": "기업용 AI Agent 플랫폼 Agent-X 출시"
+    },
+    "polaris": {
+      "url": "https://api.polarisoffice.com/ko/ai-agent",
+      "level": "official",
+      "scope": "AI 오피스 에이전트 서비스"
+    },
+    "ai_applications": {
+      "url": "https://kind.krx.co.kr/external/2024/03/13/002632/20240313006210/00591.htm",
+      "level": "official",
+      "scope": "마음AI 플랫폼 및 셀바스AI·바이브컴퍼니·플리토의 AI 응용 사업 분야; 최신 에이전트 출시 여부와 구분"
+    },
+    "daquv": {
+      "url": "https://daquv.com/ko/news",
+      "level": "official",
+      "scope": "다큐브의 기업용 AI 사업; 첨부 광통신 종목의 정체를 확정하는 자료는 아님"
+    },
+    "daquv_listing": {
+      "url": "https://thevc.kr/daquv",
+      "level": "company_profile",
+      "scope": "동명 다큐브는 비상장으로 안내됨"
+    }
+  },
+  "policy": [
+    "첨부 자료는 종목·테마 후보의 출처이며 공식 사업·계약 검증과 구분한다.",
+    "6G 편입은 차세대 통신 연관성을 뜻하며 6G 상용화 매출 확정을 뜻하지 않는다.",
+    "PQC·QKD·PUF·네트워크 보안을 세부 태그로 구분하며 양자컴퓨터 제조 테마와 구분한다.",
+    "광통신 편입은 CPO 공급망 확정을 뜻하지 않는다.",
+    "AI 에이전트와 음성·데이터·번역 응용 AI를 세부 태그로 구분한다.",
+    "시세 화면은 종목 식별에만 사용. 날짜 미상 가격·등락률·거래량은 반영하지 않는다.",
+    "현재 검토일은 과거 전략 신호 시점의 테마 공개일이 아님. 과거 백테스트에 소급 확정 테마로 사용하지 않는다."
+  ],
+  "groups": [
+    {
+      "themeKey": "6g",
+      "majorCategory": "인프라",
+      "middleCategory": "6G 통신",
+      "count": 14,
+      "stockCodes": [
+        "218410",
+        "289930",
+        "327260",
+        "032500",
+        "088800",
+        "050890",
+        "073490",
+        "138080",
+        "380540",
+        "010170",
+        "039560",
+        "264450",
+        "005930",
+        "030200"
+      ],
+      "members": [
+        {
+          "stockCode": "218410",
+          "stockName": "RFHIC",
+          "subTheme": "RF 반도체·전력증폭기"
+        },
+        {
+          "stockCode": "289930",
+          "stockName": "웨이비스",
+          "subTheme": "RF 반도체·전력증폭기"
+        },
+        {
+          "stockCode": "327260",
+          "stockName": "RF머트리얼즈",
+          "subTheme": "RF 반도체 패키지"
+        },
+        {
+          "stockCode": "032500",
+          "stockName": "케이엠더블유",
+          "subTheme": "기지국 안테나·필터"
+        },
+        {
+          "stockCode": "088800",
+          "stockName": "에이스테크",
+          "subTheme": "기지국 안테나·필터"
+        },
+        {
+          "stockCode": "050890",
+          "stockName": "쏠리드",
+          "subTheme": "이동통신 장비"
+        },
+        {
+          "stockCode": "073490",
+          "stockName": "LIG아큐버",
+          "subTheme": "통신망 시험·검증 / 이동통신 장비"
+        },
+        {
+          "stockCode": "138080",
+          "stockName": "오이솔루션",
+          "subTheme": "광통신 부품"
+        },
+        {
+          "stockCode": "380540",
+          "stockName": "옵티코어",
+          "subTheme": "광통신 부품"
+        },
+        {
+          "stockCode": "010170",
+          "stockName": "대한광통신",
+          "subTheme": "광섬유·광케이블"
+        },
+        {
+          "stockCode": "039560",
+          "stockName": "다산네트웍스",
+          "subTheme": "네트워크 장비"
+        },
+        {
+          "stockCode": "264450",
+          "stockName": "유비쿼스",
+          "subTheme": "네트워크 장비"
+        },
+        {
+          "stockCode": "005930",
+          "stockName": "삼성전자",
+          "subTheme": "6G 통신 기술·인프라"
+        },
+        {
+          "stockCode": "030200",
+          "stockName": "KT",
+          "subTheme": "6G 통신 기술·인프라"
+        }
+      ]
+    },
+    {
+      "themeKey": "optical",
+      "majorCategory": "인프라",
+      "middleCategory": "광통신/광부품",
+      "count": 10,
+      "stockCodes": [
+        "138080",
+        "380540",
+        "010170",
+        "072950",
+        "109080",
+        "046970",
+        "050890",
+        "217590",
+        "056360",
+        "062970"
+      ],
+      "members": [
+        {
+          "stockCode": "138080",
+          "stockName": "오이솔루션",
+          "subTheme": "광통신 부품"
+        },
+        {
+          "stockCode": "380540",
+          "stockName": "옵티코어",
+          "subTheme": "광통신 부품"
+        },
+        {
+          "stockCode": "010170",
+          "stockName": "대한광통신",
+          "subTheme": "광섬유·광케이블"
+        },
+        {
+          "stockCode": "072950",
+          "stockName": "빛샘전자",
+          "subTheme": "광통신 선로부품·광분배"
+        },
+        {
+          "stockCode": "109080",
+          "stockName": "옵티시스",
+          "subTheme": "디지털 광링크"
+        },
+        {
+          "stockCode": "046970",
+          "stockName": "우리로",
+          "subTheme": "광분배기·광소자"
+        },
+        {
+          "stockCode": "050890",
+          "stockName": "쏠리드",
+          "subTheme": "통신 중계기·네트워크 장비"
+        },
+        {
+          "stockCode": "217590",
+          "stockName": "티엠씨",
+          "subTheme": "광케이블·통신 인프라"
+        },
+        {
+          "stockCode": "056360",
+          "stockName": "코위버",
+          "subTheme": "광전송 장비"
+        },
+        {
+          "stockCode": "062970",
+          "stockName": "한국첨단소재",
+          "subTheme": "PLC 광소자·광모듈"
+        }
+      ]
+    },
+    {
+      "themeKey": "quantum",
+      "majorCategory": "IT/플랫폼",
+      "middleCategory": "양자보안",
+      "count": 16,
+      "stockCodes": [
+        "203650",
+        "042510",
+        "158430",
+        "456010",
+        "115500",
+        "115440",
+        "046970",
+        "056360",
+        "356680",
+        "263860",
+        "054920",
+        "053300",
+        "041460",
+        "192250",
+        "317120",
+        "062970"
+      ],
+      "members": [
+        {
+          "stockCode": "203650",
+          "stockName": "드림시큐리티",
+          "subTheme": "양자내성암호(PQC)"
+        },
+        {
+          "stockCode": "042510",
+          "stockName": "라온시큐어",
+          "subTheme": "양자내성암호(PQC)"
+        },
+        {
+          "stockCode": "158430",
+          "stockName": "아톤",
+          "subTheme": "양자내성암호(PQC)"
+        },
+        {
+          "stockCode": "456010",
+          "stockName": "아이씨티케이",
+          "subTheme": "양자보안 반도체·PUF"
+        },
+        {
+          "stockCode": "115500",
+          "stockName": "케이씨에스",
+          "subTheme": "양자보안 하드웨어"
+        },
+        {
+          "stockCode": "115440",
+          "stockName": "우리넷",
+          "subTheme": "양자암호통신·전송 장비"
+        },
+        {
+          "stockCode": "046970",
+          "stockName": "우리로",
+          "subTheme": "양자암호통신·단일광자 검출"
+        },
+        {
+          "stockCode": "056360",
+          "stockName": "코위버",
+          "subTheme": "양자암호통신·전송 장비"
+        },
+        {
+          "stockCode": "356680",
+          "stockName": "엑스게이트",
+          "subTheme": "양자보안 VPN"
+        },
+        {
+          "stockCode": "263860",
+          "stockName": "지니언스",
+          "subTheme": "PQC 적용 네트워크 보안"
+        },
+        {
+          "stockCode": "054920",
+          "stockName": "한컴위드",
+          "subTheme": "암호·인증 보안 / PQC 관련"
+        },
+        {
+          "stockCode": "053300",
+          "stockName": "한국정보인증",
+          "subTheme": "PQC 인증서"
+        },
+        {
+          "stockCode": "041460",
+          "stockName": "한국전자인증",
+          "subTheme": "PQC 인증·월렛 연구·특허"
+        },
+        {
+          "stockCode": "192250",
+          "stockName": "케이사인",
+          "subTheme": "PQC 전환·암호화"
+        },
+        {
+          "stockCode": "317120",
+          "stockName": "라닉스",
+          "subTheme": "PQC 보안 반도체"
+        },
+        {
+          "stockCode": "062970",
+          "stockName": "한국첨단소재",
+          "subTheme": "QKD 광부품·모듈"
+        }
+      ]
+    },
+    {
+      "themeKey": "security",
+      "majorCategory": "IT/플랫폼",
+      "middleCategory": "정보보안",
+      "count": 12,
+      "stockCodes": [
+        "203650",
+        "042510",
+        "158430",
+        "456010",
+        "115500",
+        "356680",
+        "263860",
+        "054920",
+        "053300",
+        "041460",
+        "192250",
+        "317120"
+      ],
+      "members": [
+        {
+          "stockCode": "203650",
+          "stockName": "드림시큐리티",
+          "subTheme": "암호·인증 보안"
+        },
+        {
+          "stockCode": "042510",
+          "stockName": "라온시큐어",
+          "subTheme": "인증·접근 보안"
+        },
+        {
+          "stockCode": "158430",
+          "stockName": "아톤",
+          "subTheme": "인증·핀테크 보안"
+        },
+        {
+          "stockCode": "456010",
+          "stockName": "아이씨티케이",
+          "subTheme": "보안칩·PUF"
+        },
+        {
+          "stockCode": "115500",
+          "stockName": "케이씨에스",
+          "subTheme": "보안 하드웨어"
+        },
+        {
+          "stockCode": "356680",
+          "stockName": "엑스게이트",
+          "subTheme": "VPN·네트워크 보안"
+        },
+        {
+          "stockCode": "263860",
+          "stockName": "지니언스",
+          "subTheme": "NAC·네트워크 접근제어"
+        },
+        {
+          "stockCode": "054920",
+          "stockName": "한컴위드",
+          "subTheme": "데이터·인증 보안"
+        },
+        {
+          "stockCode": "053300",
+          "stockName": "한국정보인증",
+          "subTheme": "전자서명·인증"
+        },
+        {
+          "stockCode": "041460",
+          "stockName": "한국전자인증",
+          "subTheme": "전자서명·인증"
+        },
+        {
+          "stockCode": "192250",
+          "stockName": "케이사인",
+          "subTheme": "데이터 암호화"
+        },
+        {
+          "stockCode": "317120",
+          "stockName": "라닉스",
+          "subTheme": "하드웨어 보안"
+        }
+      ]
+    },
+    {
+      "themeKey": "ai",
+      "majorCategory": "IT/플랫폼",
+      "middleCategory": "AI 에이전트/응용AI",
+      "count": 7,
+      "stockCodes": [
+        "402030",
+        "304100",
+        "108860",
+        "377480",
+        "041020",
+        "301300",
+        "300080"
+      ],
+      "members": [
+        {
+          "stockCode": "402030",
+          "stockName": "코난테크놀로지",
+          "subTheme": "기업용 AI·에이전트"
+        },
+        {
+          "stockCode": "304100",
+          "stockName": "솔트룩스",
+          "subTheme": "AI 에이전트 플랫폼"
+        },
+        {
+          "stockCode": "108860",
+          "stockName": "셀바스AI",
+          "subTheme": "음성인식·음성합성"
+        },
+        {
+          "stockCode": "377480",
+          "stockName": "마음AI",
+          "subTheme": "생성형 AI·업무 자동화"
+        },
+        {
+          "stockCode": "041020",
+          "stockName": "폴라리스오피스",
+          "subTheme": "AI 오피스"
+        },
+        {
+          "stockCode": "301300",
+          "stockName": "바이브컴퍼니",
+          "subTheme": "AI 데이터·분석"
+        },
+        {
+          "stockCode": "300080",
+          "stockName": "플리토",
+          "subTheme": "AI 언어 데이터·번역"
+        }
+      ]
+    }
+  ],
+  "heldForReview": [
+    {
+      "stockName": "다큐브",
+      "stockCode": null,
+      "imageIds": [
+        "image_optical"
+      ],
+      "status": "identity_unresolved",
+      "reason": "기존 상장 유니버스에 일치 종목 없음. 검색되는 동명 기업은 비상장 AI 기업으로 광통신 종목과 동일시할 수 없어 보류.",
+      "sourceIds": [
+        "daquv",
+        "daquv_listing"
+      ]
+    },
+    {
+      "stockName": "파이버프로",
+      "stockCode": "368770",
+      "imageIds": [
+        "image_optical"
+      ],
+      "status": "direct_link_unverified",
+      "reason": "광섬유 센서·광계측 기술을 보유하지만, 이미지도 CPO 직접 연관은 별도 확인 대상으로 명시. 광통신 직접 편입 보류.",
+      "sourceIds": [
+        "fiber"
+      ]
+    },
+    {
+      "stockName": "광전자",
+      "stockCode": "017900",
+      "imageIds": [
+        "image_optical"
+      ],
+      "status": "direct_link_unverified",
+      "reason": "광반도체 사업과 데이터센터 CPO 공급은 별개. 직접 광통신/CPO 공급 근거 확인 전 추가 편입 보류.",
+      "sourceIds": []
+    },
+    {
+      "stockName": "이수페타시스",
+      "stockCode": "007660",
+      "imageIds": [
+        "image_optical"
+      ],
+      "status": "related_infrastructure_only",
+      "reason": "네트워크 장비용 고다층 PCB는 관련 인프라. 광트랜시버·CPO 반도체 업체로 분류하지 않음.",
+      "sourceIds": []
+    }
+  ],
+  "reviewedStockCount": 43,
+  "activeStockCount": 40,
+  "membershipCount": 59
+}
