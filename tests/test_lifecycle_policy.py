@@ -102,3 +102,13 @@ def test_koramco_the_one_reit_excluded_on_delisting_date():
     }])
     assert apply_lifecycle_overrides(universe, as_of=date(2026, 11, 19)).iloc[0]["is_active"]
     assert not apply_lifecycle_overrides(universe, as_of=date(2026, 11, 20)).iloc[0]["is_active"]
+
+
+def test_moda_innochips_merger_exclusion_is_dated_and_identity_checked():
+    universe = pd.DataFrame([
+        {"symbol": "080420", "std_code": "KR7080420003", "market": "KOSDAQ", "is_active": True},
+        {"symbol": "080420", "std_code": "DIFFERENT_ISIN", "market": "KOSDAQ", "is_active": True},
+        {"symbol": "080420", "std_code": "KR7080420003", "market": "KOSPI", "is_active": True},
+    ])
+    assert apply_lifecycle_overrides(universe, as_of=date(2026, 12, 20))["is_active"].all()
+    assert apply_lifecycle_overrides(universe, as_of=date(2026, 12, 21))["is_active"].tolist() == [False, True, True]

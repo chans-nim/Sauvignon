@@ -52,5 +52,15 @@
     "delisting_date": "2026-11-20",
     "source_url": "https://koramcothe1.com/information/public_data.do?pageIndex=1",
     "reason": "Exchange delisting after the 2026-11-16 shareholder dissolution resolution; delisting disclosure filed 2026-11-19"
+  },
+  {
+    "symbol": "080420",
+    "std_code": "KR7080420003",
+    "market": "KOSDAQ",
+    "name": "모다이노칩",
+    "delisting_date": "2026-12-21",
+    "source_url": "https://kind.krx.co.kr/investwarn/delcompany.do?method=searchDelCompanyMain",
+    "identity_source_url": "https://kind.krx.co.kr/corpdetail/totalinfo.do?isurCd=08042&kisComCd=173496&method=searchTotalInfo&repIsuCd=KR7080420003",
+    "reason": "KRX delisting status confirms absorption merger into Logen (033290), effective 2026-12-21"
   }
 ]
