@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any, Dict, Optional
 import requests
 from src.common.settings import settings
-from src.collect.retry_policy import RetryPolicy, RetryDecision, run_with_retry
+from src.collect.retry_policy import RetryPolicy, RetryDecision, compute_backoff_delay, run_with_retry
 
 
 @dataclass
@@ -103,7 +103,18 @@ class KISClient:
                 "appkey": self.config.app_key,
                 "appsecret": self.config.app_secret,
             }
-            resp = requests.post(url, json=payload, timeout=self.timeout)
+            # Retry only failures establishing the connection. After a read
+            # timeout the server may already have issued a rate-limited token.
+            attempt = 1
+            while True:
+                try:
+                    resp = requests.post(url, json=payload, timeout=self.timeout)
+                    break
+                except requests.ConnectTimeout:
+                    if attempt >= self.retry_policy.max_attempts:
+                        raise
+                    time.sleep(compute_backoff_delay(attempt, self.retry_policy))
+                    attempt += 1
             resp.raise_for_status()
             data = resp.json()
             token = data.get("access_token")

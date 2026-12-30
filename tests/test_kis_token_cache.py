@@ -1,4 +1,34 @@
+from unittest.mock import Mock
+
+import pytest
+import requests
+
 from src.clients.kis_client import KISClient, KISConfig
+
+
+def test_token_recovers_after_connect_timeout(monkeypatch):
+    monkeypatch.delenv("KIS_TOKEN_CACHE_FILE", raising=False)
+    response = Mock()
+    response.json.return_value = {"access_token": "recovered"}
+    post = Mock(side_effect=[requests.ConnectTimeout(), response])
+    monkeypatch.setattr(requests, "post", post)
+    sleep = Mock()
+    monkeypatch.setattr("src.clients.kis_client.time.sleep", sleep)
+    client = KISClient(KISConfig(base_url="https://example.test"))
+    assert client.issue_token() == "recovered"
+    sleep.assert_called_once_with(1)
+    assert post.call_count == 2
+
+
+@pytest.mark.parametrize("error,calls", [(requests.ConnectTimeout, 4), (requests.ReadTimeout, 1)])
+def test_token_timeout_limit(monkeypatch, error, calls):
+    monkeypatch.delenv("KIS_TOKEN_CACHE_FILE", raising=False)
+    post = Mock(side_effect=error())
+    monkeypatch.setattr(requests, "post", post)
+    monkeypatch.setattr("src.clients.kis_client.time.sleep", Mock())
+    with pytest.raises(error):
+        KISClient(KISConfig(base_url="https://example.test")).issue_token()
+    assert post.call_count == calls
 
 
 def test_runner_token_cache_is_reused_across_client_processes(monkeypatch, tmp_path):
